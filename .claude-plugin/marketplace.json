@@ -1,0 +1,13 @@
+{
+  "name": "claude-code-macos-terminal-clickable-links",
+  "description": "Claude Code mod: clickable markdown links in macOS Terminal.app, link text only instead of 'text (URL)'.",
+  "owner": {
+    "name": "johannesgross1"
+  },
+  "plugins": [
+    {
+      "name": "macos-terminal-clickable-links",
+      "source": "./"
+    }
+  ]
+}

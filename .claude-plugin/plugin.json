@@ -1,0 +1,9 @@
+{
+  "name": "macos-terminal-clickable-links",
+  "version": "0.1.0",
+  "description": "Clickable markdown links in Claude Code on macOS Terminal.app: show only the link text instead of 'text (URL)' and open links with a plain click.",
+  "license": "MIT",
+  "homepage": "https://github.com/johannesgross1/claude-code-macOS-terminal-clickable-links",
+  "repository": "https://github.com/johannesgross1/claude-code-macOS-terminal-clickable-links",
+  "keywords": ["claude-code", "macos", "terminal-app", "apple-terminal", "clickable-links", "hyperlinks", "osc-8", "markdown-links", "mod", "plugin"]
+}
